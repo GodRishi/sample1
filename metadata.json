@@ -1,0 +1,7 @@
+{
+  "name": "Mehta Urban Developers - Premium Real Estate",
+  "description": "A luxury real estate corporate and project showcase website featuring high-end architectural imagery, project management, and AI-powered marketing copy generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
